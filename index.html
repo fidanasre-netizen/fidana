@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edgecut Furniture</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#fff; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:15px 40px; background:#fff; border-bottom:1px solid #eee; }
+    header h1 { font-size:20px; color:#333; }
+    nav a { margin:0 10px; text-decoration:none; color:#333; font-weight:500; }  
+    .hero { display:flex; align-items:center; justify-content:space-between; padding:50px; background:#f9f9f9; }
+    .hero-text { max-width:50%; }
+    .hero-text h2 { font-size:32px; margin-bottom:20px; }
+    .hero-text p { color:#555; margin-bottom:20px; }
+    .hero-text button { margin-right:10px; padding:10px 20px; border:none; border-radius:5px; cursor:pointer; }
+    .hero-text .btn1 { background:#ff7043; color:#fff; }
+    .hero-text .btn2 { background:#00acc1; color:#fff; }
+    .hero img { max-width:40%; }
+    section { padding:50px 40px; }
+    h2 { text-align:center; margin-bottom:30px; }
+    .products-grid, .blog-grid { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; }
+    .card { border:1px solid #ddd; border-radius:8px; padding:15px; background:#fff; width:250px; text-align:center; }
+    .card img { width:100%; border-radius:8px; margin-bottom:15px; }
+    .about { display:flex; align-items:center; justify-content:space-between; background:#f9f9f9; }
+    .about-text { max-width:50%; }
+    .about-text p { color:#555; }
+    .contact-form { display:flex; justify-content:space-between; gap:20px; }
+    form { flex:1; display:flex; flex-direction:column; }
+    form input, form textarea { margin-bottom:10px; padding:10px; border:1px solid #ccc; border-radius:5px; }
+    form button { padding:10px; background:#00acc1; color:#fff; border:none; border-radius:5px; cursor:pointer; }
+    iframe { flex:1; border:0; border-radius:8px; }
+    footer { background:#333; color:#fff; text-align:center; padding:20px; margin-top:20px; }
+  </style>  
+</head>
+<body>
+  <header>
+    <h1>EDGECUT</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Furnitures</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h2>FOR ALL YOUR FURNITURE NEEDS</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus quidem maiores perspiciatis, illo maxime voluptatum a magni suscipit.</p>
+      <button class="btn1">Contact Us</button>
+      <button class="btn2">About Us</button>
+    </div>
+    <img src="sofa.jpg" alt="Furniture Sofa">
+  </section>
+
+  <!-- Products -->
+  <section id="products">
+    <h2>OUR FURNITURE</h2>
+    <div class="products-grid">
+      <div class="card">
+        <img src="chair.jpg" alt="Chair">
+        <h3>Brown Chair Design</h3>
+        <p>$100.00</p>
+        <a href="#">Buy Now</a>
+      </div>
+      <div class="card">
+        <img src="bed.jpg" alt="Bed">
+        <h3>Double Bed Design</h3>
+        <p>$200.00</p>
+        <a href="#">Buy Now</a>
+      </div>
+      <div class="card">
+        <img src="officechair.jpg" alt="Chair">
+        <h3>House Chair Design</h3>
+        <p>$200.00</p>
+        <a href="#">Buy Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <img src="about.jpg" alt="About" width="400">
+    <div class="about-text">
+      <h2>ABOUT US</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque dolores eum consequatur ipsum repellat dolor soluta aliquid laborum.</p>
+      <button>Read More</button>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <h2>LATEST BLOG</h2>
+    <div class="blog-grid">
+      <div class="card">
+        <img src="blog1.jpg" alt="Blog1">
+        <h3>Look even slightly believable</h3>
+        <p>Alteration in some form, by injected humour, or randomized words.</p>
+        <button>Read More</button>
+      </div>
+      <div class="card">
+        <img src="blog2.jpg" alt="Blog2">
+        <h3>Anything embarrassing hidden</h3>
+        <p>Alteration in some form, by injected humour, or randomized words.</p>
+        <button>Read More</button>
+      </div>
+      <div class="card">
+        <img src="blog3.jpg" alt="Blog3">
+        <h3>Molestias magni natus dolores</h3>
+        <p>Alteration in some form, by injected humour, or randomized words.</p>
+        <button>Read More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>CONTACT US</h2>
+    <div class="contact-form">
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="text" placeholder="Phone Number" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019829639423!2d-122.41941568468353!3d37.77492977975988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c5c6ef89f%3A0x36d36e4c01c2e0f0!2sSan%20Francisco!5e0!3m2!1sen!2sus!4v1610000000000" width="100%" height="300" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Edgecut Furniture. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
